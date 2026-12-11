@@ -14,12 +14,19 @@ void clearLine(int lines) {
     }
 }
 
+void printRules() {
+    cout << "The game goes using the following rules:" << endl;
+    cout << "1. The game starts with the numbers: 0 and 1" << endl;
+    cout << "2. The next number is the sum of the previous two numbers" << endl;
+    cout << "3. The player has to guess the next number in the sequence" << endl;
+    cout << "The game starts with the numbers: 0 and 1" << endl;
+}
+
 int main() {
     cout << "--------------------------" << endl;
     cout << "------GUESS FIBONACCI-----" << endl;
     cout << "--------------------------" << endl;
     clearLine(5);
     pair<int, int> nextNumbers = runFibonacci(0, 1);
-    cout << "The game starts with the numbers: 0 and 1" << endl;
-
+    printRules();
 }
