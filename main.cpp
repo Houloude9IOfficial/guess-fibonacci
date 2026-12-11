@@ -34,24 +34,41 @@ void printRules() {
 
 int main() {
     cout << "--------------------------" << endl;
-    cout << "------GUESS FIBONACCI-----" << endl;
+    cout << "      GUESS FIBONACCI     " << endl;
     cout << "--------------------------" << endl;
+    cout << endl << "Help: " << "https://en.wikipedia.org/wiki/Fibonacci_sequence#Definition" << endl;
     clearLine(5);
     startGame();
     printRules();
     printNumbers(0, 1);
+    int n1 = 0;
+    int n2 = 1;
+    int goal;
+    cout << "Do you have a goal (e.g, over 50)? If yes, enter the number. If no, enter 0: ";
+    cin >> goal;
     while (true) {
+        if (goal != 0 && n1 > goal) {
+            cout << "Congratulations! You've reached your goal of " << goal << "!" << endl;
+            break;
+        }
         int guess;
         cout << "Enter your guess for the next number: ";
         cin >> guess;
 
-        pair<int, int> nextNumbers = runFibonacci(0, 1);
+        pair<int, int> nextNumbers = runFibonacci(n1, n2);
+        clearLine(10);
         if (guess == nextNumbers.first) {
             cout << "Correct! The next number is: " << nextNumbers.first << endl;
+            n1 = nextNumbers.first;
+            n2 = nextNumbers.second;
             printNumbers(nextNumbers.first, nextNumbers.second);
         } else {
             cout << "Incorrect. The correct number was: " << nextNumbers.first << endl;
             break;
         }
     }
+    clearLine(15);
+    cout << "Final numbers reached: " << n1 << " and " << n2 << endl;
+    cout << "Thanks for playing!" << endl;
+    cout << "Made by Nicolas" << endl;
 }
