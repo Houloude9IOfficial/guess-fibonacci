@@ -14,6 +14,16 @@ void clearLine(int lines) {
     }
 }
 
+int startGame() {
+    cout << "Press Enter to start the game..." << endl;
+    cin.get();
+    return 0;
+}
+
+void printNumbers(int num1, int num2) {
+    cout << "The current numbers are: " << num1 << " and " << num2 << endl;
+}
+
 void printRules() {
     cout << "The game goes using the following rules:" << endl;
     cout << "1. The game starts with the numbers: 0 and 1" << endl;
@@ -27,6 +37,21 @@ int main() {
     cout << "------GUESS FIBONACCI-----" << endl;
     cout << "--------------------------" << endl;
     clearLine(5);
-    pair<int, int> nextNumbers = runFibonacci(0, 1);
+    startGame();
     printRules();
+    printNumbers(0, 1);
+    while (true) {
+        int guess;
+        cout << "Enter your guess for the next number: ";
+        cin >> guess;
+
+        pair<int, int> nextNumbers = runFibonacci(0, 1);
+        if (guess == nextNumbers.first) {
+            cout << "Correct! The next number is: " << nextNumbers.first << endl;
+            printNumbers(nextNumbers.first, nextNumbers.second);
+        } else {
+            cout << "Incorrect. The correct number was: " << nextNumbers.first << endl;
+            break;
+        }
+    }
 }
