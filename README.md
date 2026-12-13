@@ -4,10 +4,11 @@
 
 <div style="margin-top: 50px;"></div>
 
-<h1 style="
+<h1 align="center" style="
   text-align: center;
   font-size: 2em;
   text-transform: uppercase;">How to play</h1>
+  
 1. Run the program & start game.
 2. Set a goal<sup><span style="
   font-size: 0.55em;
@@ -18,7 +19,7 @@
 5. The program will tell you if your guess is correct or not.
 6. Continue until you get it right.
 
-<h1 style="
+<h1 align="center" style="
   text-align: center;
   font-size: 2em;
   text-transform: uppercase;">Hint</h1>
@@ -27,13 +28,13 @@ You can go [here](https://en.wikipedia.org/wiki/Fibonacci_sequence#Definition) a
 It's every other number, e.g 1, 3, 8, 21, etc..
 
 <img src="sequence.png" alt="image from wikipedia showing the sequence" align="center" width="100%" height="auto" />
-<div class="latex" style="  text-align: center;
+<div class="latex" align="center" style="  text-align: center;
   font-size: 1.5em;
   margin-top: 20px;">
 F<sub>n</sub> = F<sub>n-1</sub> + F<sub>n-2</sub>
 </div>
 
-<details class="center" style="margin-top: 50px;text-align: center;">
+<details align="center" class="center" style="margin-top: 50px;text-align: center;">
 <summary>The correct sequence</summary>
 1, 3, 8, 21, 55, 144, etc...
 
