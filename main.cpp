@@ -32,12 +32,16 @@ void printRules() {
     cout << "The game starts with the numbers: 0 and 1" << endl;
 }
 
-int main() {
+void bannerandhelp() {
     cout << "--------------------------" << endl;
     cout << "      GUESS FIBONACCI     " << endl;
     cout << "--------------------------" << endl;
     cout << endl << "Help: " << "https://en.wikipedia.org/wiki/Fibonacci_sequence#Definition" << endl;
     cout << "Use -1 to exit the game at any time." << endl;
+}
+
+int main() {
+    bannerandhelp();
     clearLine(5);
     startGame();
     printRules();

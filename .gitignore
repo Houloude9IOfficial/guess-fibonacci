@@ -32,5 +32,5 @@
 *.app
 *.dmg
 .vscode
-main.dSYM
+*.dSYM
 main
