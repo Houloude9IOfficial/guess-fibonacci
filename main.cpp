@@ -37,15 +37,19 @@ int main() {
     cout << "      GUESS FIBONACCI     " << endl;
     cout << "--------------------------" << endl;
     cout << endl << "Help: " << "https://en.wikipedia.org/wiki/Fibonacci_sequence#Definition" << endl;
+    cout << "Use -1 to exit the game at any time." << endl;
     clearLine(5);
     startGame();
     printRules();
-    printNumbers(0, 1);
     int n1 = 0;
     int n2 = 1;
+    int score = 1;
+    int guesses = 1;
     int goal;
     cout << "Do you have a goal (e.g, over 50)? If yes, enter the number. If no, enter 0: ";
     cin >> goal;
+    clearLine(5);
+    printNumbers(0, 1);
     while (true) {
         if (goal != 0 && n1 > goal) {
             cout << "Congratulations! You've reached your goal of " << goal << "!" << endl;
@@ -54,21 +58,36 @@ int main() {
         int guess;
         cout << "Enter your guess for the next number: ";
         cin >> guess;
+        if (guess == -1) {
+            cout << "You exited the game." << endl;
+            break;
+        }
 
         pair<int, int> nextNumbers = runFibonacci(n1, n2);
-        clearLine(10);
+        clearLine(20);
         if (guess == nextNumbers.first) {
-            cout << "Correct! The next number is: " << nextNumbers.first << endl;
+            guesses++;
+            cout << "Score: " << score << endl;
+            if (goal != 0 && nextNumbers.first > goal) {
+                cout << "Congratulations! You've reached your goal of " << goal*10 << "!" << endl;
+                break;
+            }
+            
+            cout << "Correct! ";
+            cout << "The next number is: " << nextNumbers.first << endl;
+            score++;
             n1 = nextNumbers.first;
             n2 = nextNumbers.second;
             printNumbers(nextNumbers.first, nextNumbers.second);
         } else {
+            clearLine(20);
             cout << "Incorrect. The correct number was: " << nextNumbers.first << endl;
+            clearLine(2);
             break;
         }
     }
-    clearLine(15);
     cout << "Final numbers reached: " << n1 << " and " << n2 << endl;
+    cout << "Your final score is: " << score << endl;
     cout << "Thanks for playing!" << endl;
     cout << "Made by Nicolas" << endl;
 }
