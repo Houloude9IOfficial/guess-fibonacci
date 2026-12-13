@@ -8,7 +8,7 @@
   text-align: center;
   font-size: 2em;
   text-transform: uppercase;">How to play</h1>
-  
+
 1. Run the program & start game.
 2. Set a goal<sup><span style="
   font-size: 0.55em;
@@ -23,9 +23,10 @@
   text-align: center;
   font-size: 2em;
   text-transform: uppercase;">Hint</h1>
-The Fibonacci sequence is a series of numbers where each number is the sum of the two preceding ones, usually starting with 0 and 1.
-You can go [here](https://en.wikipedia.org/wiki/Fibonacci_sequence#Definition) and find the correct sequence.
-It's every other number, e.g 1, 3, 8, 21, etc..
+
+<p>The Fibonacci sequence is a series of numbers where each number is the sum of the two preceding ones, usually starting with 0 and 1.
+You can go <a href="https://en.wikipedia.org/wiki/Fibonacci_sequence#Definition">here</a> and find the correct sequence.
+It's every other number, e.g 1, 3, 8, 21, etc..</p>
 
 <img src="sequence.png" alt="image from wikipedia showing the sequence" align="center" width="100%" height="auto" />
 <div class="latex" align="center" style="  text-align: center;
@@ -36,6 +37,6 @@ F<sub>n</sub> = F<sub>n-1</sub> + F<sub>n-2</sub>
 
 <details align="center" class="center" style="margin-top: 50px;text-align: center;">
 <summary>The correct sequence</summary>
-1, 3, 8, 21, 55, 144, etc...
+<p>1, 3, 8, 21, 55, 144, etc...</p>
 
 </details>
