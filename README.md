@@ -34,9 +34,3 @@ It's every other number, e.g 1, 3, 8, 21, etc..</p>
   margin-top: 20px;">
 F<sub>n</sub> = F<sub>n-1</sub> + F<sub>n-2</sub>
 </div>
-
-<details align="center" class="center" style="margin-top: 50px;text-align: center;">
-<summary>The correct sequence</summary>
-<p>1, 3, 8, 21, 55, 144, etc...</p>
-
-</details>
